@@ -1,0 +1,10 @@
+parameters:
+	level: 6
+	paths:
+		- modules
+	checkGenericClassInNonGenericObjectType: false
+	ignoreErrors:
+#	    - '#Call to an undefined method Illuminate\\Database\\Query\\Builder::[a-zA-Z]+\(\).#'
+#	    - '#Call to an undefined method Illuminate\\Database\\Eloquent\\Relations\\MorphToMany::[a-zA-Z]+\(\).#'
+#	    - '#Call to an undefined method Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany::[a-zA-Z]+\(\).#'
+#	    - '#Method [a-zA-Z0-9\\_]+::[a-zA-Z]+\(\) should return [a-zA-Z0-9\\_]+ but returns Illuminate\\Database\\Query\\Builder.#'

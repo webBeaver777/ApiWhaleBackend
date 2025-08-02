@@ -1,0 +1,21 @@
+{
+	"id": "e4fd279f-2cfe-4177-9f5f-e09c79c14c86",
+	"name": "Development",
+	"values": [
+		{
+			"key": "url",
+			"value": "http://api.meta-force.test",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "token",
+			"value": "wucfszpHwhFvRmRtq1WFIBK1N9iQVZXDltUADoWeASTO1dTND2YVH3ciwhk6",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2023-06-12T09:07:53.551Z",
+	"_postman_exported_using": "Postman/10.14.9"
+}

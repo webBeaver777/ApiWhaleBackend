@@ -1,0 +1,214 @@
+{
+	"info": {
+		"_postman_id": "364c83da-33cb-4635-8f22-eac28b694f4d",
+		"name": "Notification status",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "24021941"
+	},
+	"item": [
+		{
+			"name": "v1",
+			"item": [
+				{
+					"name": "Store a status",
+					"item": [
+						{
+							"name": "201 - Created",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{token}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{url}}/v1/notifications/1/statuses?is_read=1&user_id=3434",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"v1",
+										"notifications",
+										"1",
+										"statuses"
+									],
+									"query": [
+										{
+											"key": "is_read",
+											"value": "1"
+										},
+										{
+											"key": "user_id",
+											"value": "3434"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "401 - Unauthorized",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{url}}/v1/notifications/2/statuses",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"v1",
+										"notifications",
+										"2",
+										"statuses"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Store statuses",
+					"item": [
+						{
+							"name": "201 - Created",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{token}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{url}}/v1/notifications/statuses?notification_ids[]=1&notification_ids[]=2&notification_ids[]=3&is_read=1&user_id=3435",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"v1",
+										"notifications",
+										"statuses"
+									],
+									"query": [
+										{
+											"key": "notification_ids[]",
+											"value": "1"
+										},
+										{
+											"key": "notification_ids[]",
+											"value": "2"
+										},
+										{
+											"key": "notification_ids[]",
+											"value": "3"
+										},
+										{
+											"key": "is_read",
+											"value": "1"
+										},
+										{
+											"key": "user_id",
+											"value": "3435"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "401 - Unauthorized",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{url}}/v1/notifications/statuses",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"v1",
+										"notifications",
+										"statuses"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "422 - Unprocessable Content Copy",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{token}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{url}}/v1/notifications/statuses",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"v1",
+										"notifications",
+										"statuses"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		}
+	]
+}

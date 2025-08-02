@@ -1,0 +1,109 @@
+{
+	"info": {
+		"_postman_id": "46ed3805-26d8-4d13-85d6-5dd1058e86e3",
+		"name": "User authentication",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "24021941"
+	},
+	"item": [
+		{
+			"name": "v1",
+			"item": [
+				{
+					"name": "Verify",
+					"item": [
+						{
+							"name": "200 - Success",
+							"request": {
+								"auth": {
+									"type": "noauth"
+								},
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{url}}/v1/users/auth/verify?address=0x1b000082b09d4cca9f59b0458047c518dbc2fa64&signature=0x57f6e3de2841457a03592d79e1f5c3d70cc5efac12db85f06052b89f65eae46b1e45ed07b0fa62df4307885317aa014f1e655ef404ede352b37edf9e08dbd3101b&message=Sign this message to confirm you own this wallet address. This action will not cost any gas fees.\\n\\nNonce: NXGGWRdxN8ZwBm7q",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"v1",
+										"users",
+										"auth",
+										"verify"
+									],
+									"query": [
+										{
+											"key": "address",
+											"value": "0x1b000082b09d4cca9f59b0458047c518dbc2fa64"
+										},
+										{
+											"key": "signature",
+											"value": "0x57f6e3de2841457a03592d79e1f5c3d70cc5efac12db85f06052b89f65eae46b1e45ed07b0fa62df4307885317aa014f1e655ef404ede352b37edf9e08dbd3101b"
+										},
+										{
+											"key": "message",
+											"value": "Sign this message to confirm you own this wallet address. This action will not cost any gas fees.\\n\\nNonce: NXGGWRdxN8ZwBm7q"
+										},
+										{
+											"key": "remerber_token",
+											"value": "$2y$10$laRcakzjJ/HW3/KewIk0z.1jfdrzjwUjk3ARIEctb98Qp8Ema0o76",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Message",
+					"item": [
+						{
+							"name": "200 - Success",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{token}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{url}}/v1/users/auth/message",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"v1",
+										"users",
+										"auth",
+										"message"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,285 @@
+{
+	"info": {
+		"_postman_id": "00fea5ad-fc95-421f-8295-13a7a77d5159",
+		"name": "Ticket",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "24021941"
+	},
+	"item": [
+		{
+			"name": "v1",
+			"item": [
+				{
+					"name": "Get tickets",
+					"item": [
+						{
+							"name": "200 - Success",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "$2y$10$UuQU14PKlfm6e8UsdJVyj.bbZLPOFC4IJXcO/gaJePnZNXYivX4RO",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{url}}/v1/ticket/my",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"v1",
+										"ticket",
+										"my"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Get a ticket",
+					"item": [
+						{
+							"name": "200 - Success",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "$2y$10$UuQU14PKlfm6e8UsdJVyj.bbZLPOFC4IJXcO/gaJePnZNXYivX4RO",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{url}}/v1/ticket/12",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"v1",
+										"ticket",
+										"12"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "v2",
+			"item": [
+				{
+					"name": "Get tickets",
+					"item": [
+						{
+							"name": "200 - Success",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{token}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{url}}/v1/tickets?user_id=84850&per_page=4&page=1",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"v1",
+										"tickets"
+									],
+									"query": [
+										{
+											"key": "user_id",
+											"value": "84850"
+										},
+										{
+											"key": "per_page",
+											"value": "4"
+										},
+										{
+											"key": "page",
+											"value": "1"
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "401 - Unauthorized",
+							"request": {
+								"auth": {
+									"type": "noauth"
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{url}}/v1/tickets?user_id=84850&per_page=5&page=1",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"v1",
+										"tickets"
+									],
+									"query": [
+										{
+											"key": "user_id",
+											"value": "84850"
+										},
+										{
+											"key": "per_page",
+											"value": "5"
+										},
+										{
+											"key": "page",
+											"value": "1"
+										}
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Get a ticket",
+					"item": [
+						{
+							"name": "200 - Success",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{token}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{url}}/v1/tickets/12",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"v1",
+										"tickets",
+										"12"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "404 - Not found",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{token}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{url}}/v1/tickets/0",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"v1",
+										"tickets",
+										"0"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "401 - Unauthorized",
+							"request": {
+								"auth": {
+									"type": "noauth"
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{url}}/v1/tickets/12",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"v1",
+										"tickets",
+										"12"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		}
+	]
+}

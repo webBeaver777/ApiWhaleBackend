@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="./vendor/phpunit/phpunit/phpunit.xsd"
+    bootstrap="vendor/autoload.php"
+    colors="true"
+>
+    <testsuites>
+        <testsuite name="Modules">
+            <directory suffix="Test.php">./modules/Post/Tests</directory>
+            <directory suffix="Test.php">./modules/User/Tests</directory>
+            <directory suffix="Test.php">./modules/Transaction/Tests</directory>
+            <directory suffix="Test.php">./modules/Ticket/Tests</directory>
+            <directory suffix="Test.php">./modules/TextTestimonial/Tests</directory>
+            <directory suffix="Test.php">./modules/WalletHistory/Tests</directory>
+            <directory suffix="Test.php">./modules/Variable/Tests</directory>
+            <directory suffix="Test.php">./modules/TestimonialVideo/Tests</directory>
+            <directory suffix="Test.php">./modules/Contest/Tests</directory>
+            <directory suffix="Test.php">./modules/Profile/Tests</directory>
+            <directory suffix="Test.php">./modules/Notification/Tests</directory>
+            <directory suffix="Test.php">./modules/Search/Tests</directory>
+            <directory suffix="Test.php">./modules/Publication/Tests</directory>
+            <directory suffix="Test.php">./modules/Subscribe/Tests</directory>
+            <directory suffix="Test.php">./modules/ChangeWallet/Tests</directory>
+            <directory suffix="Test.php">./modules/Home/Tests</directory>
+            <directory suffix="Test.php">./modules/Roadmap/Tests</directory>
+            <directory suffix="Test.php">./modules/SmartContract/Tests</directory>
+            <directory suffix="Test.php">./modules/Footer/Tests</directory>
+            <directory suffix="Test.php">./modules/Terms/Tests</directory>
+            <directory suffix="Test.php">./modules/ForceCoin/Tests</directory>
+            <directory suffix="Test.php">./modules/NotificationUsers/Tests</directory>
+            <directory suffix="Test.php">./modules/Faq/Tests</directory>
+        </testsuite>
+        <testsuite name="Feature">
+            <directory suffix="Test.php">./tests/Feature</directory>
+        </testsuite>
+        <testsuite name="Unit">
+            <directory suffix="Test.php">./tests/Unit</directory>
+        </testsuite>
+    </testsuites>
+    <source>
+        <include>
+            <directory suffix=".php">./app</directory>
+        </include>
+    </source>
+    <php>
+        <env name="APP_ENV" value="testing"/>
+        <env name="BCRYPT_ROUNDS" value="4"/>
+        <env name="CACHE_DRIVER" value="array"/>
+        <env name="DB_CONNECTION" value="mysql"/>
+        <env name="MAIL_MAILER" value="array"/>
+        <env name="QUEUE_CONNECTION" value="sync"/>
+        <env name="SESSION_DRIVER" value="array"/>
+        <env name="TELESCOPE_ENABLED" value="false"/>
+        <env name="BROADCAST_DRIVER" value="null"/>
+    </php>
+</phpunit>

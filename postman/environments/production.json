@@ -1,0 +1,21 @@
+{
+	"id": "e97a127e-791a-40f8-b3ca-b6f17d37a090",
+	"name": "Production",
+	"values": [
+		{
+			"key": "url",
+			"value": "https://back.meta-force.space/api",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "token",
+			"value": "wucfszpHwhFvRmRtq1WFIBK1N9iQVZXDltUADoWeASTO1dTND2YVH3ciwhk6",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2023-06-07T14:16:25.124Z",
+	"_postman_exported_using": "Postman/10.14.9"
+}

@@ -1,0 +1,149 @@
+{
+	"info": {
+		"_postman_id": "704f2d52-c5f5-4699-ace8-affb4cfec4fa",
+		"name": "Ticket message",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "24021941"
+	},
+	"item": [
+		{
+			"name": "v1",
+			"item": [
+				{
+					"name": "Get ticket messages",
+					"item": [
+						{
+							"name": "200 - Success",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "$2y$10$UuQU14PKlfm6e8UsdJVyj.bbZLPOFC4IJXcO/gaJePnZNXYivX4RO",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{url}}/v1/ticket/27/messages",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"v1",
+										"ticket",
+										"27",
+										"messages"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "v2",
+			"item": [
+				{
+					"name": "Get ticket messages",
+					"item": [
+						{
+							"name": "200 - Success",
+							"request": {
+								"auth": {
+									"type": "bearer",
+									"bearer": [
+										{
+											"key": "token",
+											"value": "{{token}}",
+											"type": "string"
+										}
+									]
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{url}}/v1/tickets/27/messages",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"v1",
+										"tickets",
+										"27",
+										"messages"
+									],
+									"query": [
+										{
+											"key": "per_page",
+											"value": "4",
+											"disabled": true
+										},
+										{
+											"key": "page",
+											"value": "1",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "401 - Unauthorized",
+							"request": {
+								"auth": {
+									"type": "noauth"
+								},
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{url}}/v1/tickets?user_id=84850&per_page=5&page=1",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"v1",
+										"tickets"
+									],
+									"query": [
+										{
+											"key": "user_id",
+											"value": "84850"
+										},
+										{
+											"key": "per_page",
+											"value": "5"
+										},
+										{
+											"key": "page",
+											"value": "1"
+										}
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"id": "4edacf06-d95b-4aab-80f7-46d977b48898",
+	"name": "Staging",
+	"values": [
+		{
+			"key": "url",
+			"value": "https://api.metaforcespace.com/api",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "token",
+			"value": "wucfszpHwhFvRmRtq1WFIBK1N9iQVZXDltUADoWeASTO1dTND2YVH3ciwhk6",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2023-06-07T14:18:49.498Z",
+	"_postman_exported_using": "Postman/10.14.9"
+}

@@ -1,0 +1,302 @@
+{
+	"info": {
+		"_postman_id": "13a82d63-7ec0-4492-afed-5854f75e182d",
+		"name": "Variable",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "24021941"
+	},
+	"item": [
+		{
+			"name": "v1",
+			"item": [
+				{
+					"name": "Get valiables",
+					"item": [
+						{
+							"name": "200 - Success",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{url}}/v1/variables",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"v1",
+										"variables"
+									],
+									"query": [
+										{
+											"key": "keys[]",
+											"value": "foo",
+											"disabled": true
+										},
+										{
+											"key": "keys[]",
+											"value": "bar",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "Get all variables",
+									"originalRequest": {
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text"
+											}
+										],
+										"url": {
+											"raw": "{{url}}/v2/variables",
+											"host": [
+												"{{url}}"
+											],
+											"path": [
+												"v2",
+												"variables"
+											]
+										}
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Server",
+											"value": "nginx"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										},
+										{
+											"key": "X-Powered-By",
+											"value": "PHP/8.2.6"
+										},
+										{
+											"key": "Cache-Control",
+											"value": "no-cache, private"
+										},
+										{
+											"key": "Date",
+											"value": "Thu, 01 Jun 2023 13:55:09 GMT"
+										},
+										{
+											"key": "X-RateLimit-Limit",
+											"value": "60"
+										},
+										{
+											"key": "X-RateLimit-Remaining",
+											"value": "59"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"data\": []\n}"
+								},
+								{
+									"name": "Get special variables",
+									"originalRequest": {
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text"
+											}
+										],
+										"url": {
+											"raw": "{{url}}/v2/variables?keys[]=foo&keys[]=bar",
+											"host": [
+												"{{url}}"
+											],
+											"path": [
+												"v2",
+												"variables"
+											],
+											"query": [
+												{
+													"key": "keys[]",
+													"value": "foo"
+												},
+												{
+													"key": "keys[]",
+													"value": "bar"
+												}
+											]
+										}
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Server",
+											"value": "nginx"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										},
+										{
+											"key": "X-Powered-By",
+											"value": "PHP/8.2.6"
+										},
+										{
+											"key": "Cache-Control",
+											"value": "no-cache, private"
+										},
+										{
+											"key": "Date",
+											"value": "Thu, 01 Jun 2023 13:55:09 GMT"
+										},
+										{
+											"key": "X-RateLimit-Limit",
+											"value": "60"
+										},
+										{
+											"key": "X-RateLimit-Remaining",
+											"value": "59"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"data\": []\n}"
+								}
+							]
+						},
+						{
+							"name": "422 - Unprocessable Content",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{url}}/v1/variables",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"v1",
+										"variables"
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "422 - Unprocessable Content",
+									"originalRequest": {
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text"
+											}
+										],
+										"url": {
+											"raw": "{{url}}/v2/variables",
+											"host": [
+												"{{url}}"
+											],
+											"path": [
+												"v2",
+												"variables"
+											],
+											"query": [
+												{
+													"key": "keys",
+													"value": null,
+													"disabled": true
+												},
+												{
+													"key": "keys[]",
+													"value": null,
+													"disabled": true
+												}
+											]
+										}
+									},
+									"status": "Unprocessable Content",
+									"code": 422,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Server",
+											"value": "nginx"
+										},
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										},
+										{
+											"key": "Transfer-Encoding",
+											"value": "chunked"
+										},
+										{
+											"key": "Connection",
+											"value": "keep-alive"
+										},
+										{
+											"key": "X-Powered-By",
+											"value": "PHP/8.2.6"
+										},
+										{
+											"key": "Cache-Control",
+											"value": "no-cache, private"
+										},
+										{
+											"key": "Date",
+											"value": "Thu, 01 Jun 2023 13:56:12 GMT"
+										},
+										{
+											"key": "X-RateLimit-Limit",
+											"value": "60"
+										},
+										{
+											"key": "X-RateLimit-Remaining",
+											"value": "59"
+										}
+									],
+									"cookie": [],
+									"body": "{\n    \"message\": \"The keys field must be an array.\",\n    \"errors\": {\n        \"keys\": [\n            \"The keys field must be an array.\"\n        ]\n    }\n}"
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}
